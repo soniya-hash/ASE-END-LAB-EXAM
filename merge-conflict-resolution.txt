@@ -1,0 +1,10 @@
+Merge conflict demonstration
+
+Both develop and feature/guest-details changed the guest-information section.
+The conflict was resolved by keeping the combined requirement:
+"Maintain Guest Information and Customer Personal Details".
+
+In a live demonstration, run:
+  git checkout develop
+  git merge feature/guest-details
+Then edit the conflicted file, remove conflict markers, run git add ., and git commit.

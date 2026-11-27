@@ -1,0 +1,3 @@
+Guest Details Feature
+- Store guest name and contact details
+- Maintain reservation details
