@@ -1,6 +1,6 @@
 HOTEL ROOM BOOKING SYSTEM
 1. Search Rooms
 2. Room Reservation
-3. Maintain Guest Information
+3. Save Guest Name, Phone Number, Address and ID Details
 4. Check-in
 5. Checkout and Billing
